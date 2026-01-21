@@ -1,0 +1,84 @@
+/* Page1 样式 - 封面页 */
+.page1-container {
+  /* background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(10px); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Logo 区域 */
+.page1-logo {
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  z-index: 10;
+}
+
+.page1-logo-img {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.page1-logo-img:hover {
+  opacity: 1;
+}
+
+.page1-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  text-align: center;
+  line-height: 1.4;
+  background: linear-gradient(135deg, #b4c1ff 0%, #c992ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page1-subtitle {
+  font-size: 18px;
+  color: #fff;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.page1-date {
+  font-size: 16px;
+  color: #fff;
+  font-weight: 600px;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+/* 底部呈现单位 */
+.page1-footer {
+  position: absolute;
+  bottom: 80px;
+  text-align: center;
+}
+
+.page1-company {
+  font-size: 14px;
+  color: #FFF;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.page1-department {
+  font-size: 14px;
+  color: #FFF;
+  letter-spacing: 1px;
+}
+
+.page1-scroll-tip {
+
+  font-size: medium;
+  position: absolute;
+  bottom: 20px;
+}

@@ -1,0 +1,44 @@
+/* Page2 样式 - 核心指标数据页 */
+.page2-container {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.page2-title {
+  font-size: 32px;
+  margin-top: 60px;
+}
+
+.page2-metrics-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.page2-metric-card {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 0 20px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  text-align: left;
+  border-left: 5px solid #00c6ff;
+  backdrop-filter: blur(5px);
+}
+
+.page2-metric-label {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.page2-metric-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.page2-metric-unit {
+  font-size: 14px;
+}

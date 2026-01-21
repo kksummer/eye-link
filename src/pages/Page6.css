@@ -1,0 +1,20 @@
+/* Page6 样式 - AI闭环效果 */
+
+/* 图表容器高度控制 */
+.page6-chart-container {
+  margin-top: 10px;
+  max-height: 240px;
+  height: 240px;
+}
+
+/* 违规行为改善对比图表容器 */
+.page6-comparison-container {
+  margin-top: 10px;
+  max-height: 280px;
+  height: 280px;
+}
+
+/* 第二个标题的上边距 */
+.page6-second-title {
+  margin-top: 10px;
+}

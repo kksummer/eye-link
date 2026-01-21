@@ -1,0 +1,23 @@
+/* Page4 专用样式 */
+
+/* 漏斗图容器高度控制 */
+.page4-funnel-container {
+  margin-top: 10px;
+  max-height: 200px;
+  height: 200px;
+}
+
+/* 趋势图容器高度控制 */
+.page4-trend-container {
+  margin-top: 20px;
+  max-height: 260px;
+  height: 260px;
+}
+
+/* 第二个标题的上边距调整 */
+.page4-second-title {
+  margin-top: 10px;
+}
+.text-section {
+  margin: 0 20px;
+}

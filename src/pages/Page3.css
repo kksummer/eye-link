@@ -1,0 +1,11 @@
+/* Page3 样式 - 增长趋势页 */
+.page3-chart-container {
+  margin-top: 20px;
+  height: 30%;
+  max-height: 180px;
+  min-height: 180px;
+}
+
+.page3-text-section {
+  margin: 0 20px;
+}
